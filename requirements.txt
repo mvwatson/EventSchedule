@@ -1,0 +1,5 @@
+requests
+python-dotenv
+pytesseract
+Pillow
+beautifulsoup4
